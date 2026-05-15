@@ -1,0 +1,52 @@
+.section {
+  background: var(--warm-white);
+  border-top: 1px solid var(--sand);
+  border-bottom: 1px solid var(--sand);
+  padding: 80px 5%;
+}
+.inner { max-width: 1100px; margin: 0 auto; }
+.header { text-align: center; margin-bottom: 40px; }
+.tag {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--clay);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+.h2 {
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 10px;
+}
+.sub { font-size: 16px; color: var(--ink-muted); font-weight: 300; }
+
+.tabBar {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  background: var(--sand);
+  padding: 5px;
+  border-radius: 100px;
+  width: fit-content;
+  margin: 0 auto 36px;
+}
+.tab {
+  padding: 10px 26px;
+  border-radius: 100px;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: all .2s;
+}
+.activeTab {
+  background: var(--warm-white);
+  color: var(--ink);
+  box-shadow: 0 2px 8px rgba(60,30,10,.1);
+}
+
+.panel { animation: fadeUp .3s ease; }

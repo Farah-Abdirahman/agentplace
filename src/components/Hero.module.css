@@ -1,0 +1,203 @@
+.hero {
+  padding: 140px 5% 80px;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--green-light);
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 100px;
+  margin-bottom: 24px;
+  border: 1px solid var(--green-border);
+}
+.dot {
+  width: 6px; height: 6px;
+  background: var(--green);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.h1 {
+  font-family: var(--font-display);
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  color: var(--ink);
+  margin-bottom: 20px;
+}
+.h1 em {
+  font-style: italic;
+  color: var(--clay);
+  font-weight: 400;
+}
+
+.sub {
+  font-size: 18px;
+  color: var(--ink-muted);
+  line-height: 1.65;
+  margin-bottom: 36px;
+  font-weight: 300;
+  max-width: 440px;
+}
+
+.ctas {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  background: var(--clay);
+  color: #fff;
+  padding: 13px 26px;
+  border-radius: 100px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all .2s;
+}
+.btnPrimary:hover {
+  background: var(--clay-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(196,149,106,.35);
+}
+
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+  color: var(--ink);
+  padding: 13px 26px;
+  border-radius: 100px;
+  font-size: 15px;
+  font-weight: 500;
+  border: 1.5px solid var(--sand-dark);
+  transition: all .2s;
+}
+.btnOutline:hover {
+  border-color: var(--clay);
+  color: var(--clay);
+}
+
+.trust {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink-light);
+}
+.trust svg { color: var(--clay); flex-shrink: 0; }
+
+/* VISUAL */
+.visual { position: relative; }
+
+.card {
+  background: var(--warm-white);
+  border: 1px solid var(--sand-dark);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: var(--shadow-md);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--sand);
+}
+.cardHeader h4 { font-size: 14px; font-weight: 500; }
+
+.avatar {
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--clay), var(--clay-dark));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.online { font-size: 12px; color: var(--green); font-weight: 500; }
+
+.statusDot {
+  width: 8px; height: 8px;
+  background: var(--green);
+  border-radius: 50%;
+  margin-left: auto;
+  animation: pulse 2s infinite;
+}
+
+.bubbleAgent, .bubbleUser {
+  padding: 11px 15px;
+  border-radius: 14px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  margin-bottom: 8px;
+  max-width: 88%;
+}
+.bubbleAgent {
+  background: var(--sand);
+  color: var(--ink);
+  border-bottom-left-radius: 4px;
+}
+.bubbleUser {
+  background: var(--clay);
+  color: #fff;
+  margin-left: auto;
+  border-bottom-right-radius: 4px;
+}
+
+.typing {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding: 12px 16px;
+  background: var(--sand);
+  border-radius: 12px;
+  width: fit-content;
+  border-bottom-left-radius: 4px;
+}
+.typing span {
+  width: 6px; height: 6px;
+  background: var(--ink-light);
+  border-radius: 50%;
+  animation: bounce .8s infinite;
+}
+.typing span:nth-child(2) { animation-delay: .15s; }
+.typing span:nth-child(3) { animation-delay: .3s; }
+
+.floatBadge {
+  position: absolute;
+  background: var(--warm-white);
+  border: 1px solid var(--sand-dark);
+  border-radius: 12px;
+  padding: 9px 14px;
+  box-shadow: var(--shadow);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+.topRight { top: -14px; right: -14px; }
+.bottomLeft { bottom: -14px; left: -14px; }
+
+@media(max-width: 768px) {
+  .hero { grid-template-columns: 1fr; padding-top: 100px; gap: 40px; }
+  .h1 { font-size: 36px; }
+  .floatBadge { display: none; }
+}
