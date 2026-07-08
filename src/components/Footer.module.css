@@ -1,0 +1,29 @@
+.cta {
+  background: var(--ink);
+  padding: 80px 5%;
+  text-align: center;
+}
+.ctaH2 { font-family: var(--font-display); font-size: 42px; font-weight: 700; color: #fff; letter-spacing: -1px; margin-bottom: 14px; }
+.ctaP { font-size: 17px; color: rgba(255,255,255,.6); max-width: 440px; margin: 0 auto 36px; font-weight: 300; }
+.ctaBtn {
+  display: inline-block;
+  background: var(--cream); color: var(--ink);
+  padding: 14px 32px; border-radius: 100px;
+  font-size: 16px; font-weight: 500;
+  transition: all .2s;
+}
+.ctaBtn:hover { background: #fff; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.2); }
+.footer {
+  padding: 28px 5%;
+  border-top: 1px solid var(--sand);
+  background: var(--warm-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.footer p { font-size: 13px; color: var(--ink-light); }
+.note { font-size: 12px; color: var(--ink-light); }
+.logo { font-family: var(--font-display); font-size: 18px; font-weight: 700; color: var(--ink); }
+.logo span { color: var(--clay); }

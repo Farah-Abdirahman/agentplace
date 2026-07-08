@@ -1,0 +1,191 @@
+.page {
+  min-height: 100vh;
+  background: var(--cream);
+  display: flex;
+  flex-direction: column;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 5%;
+  border-bottom: 1px solid var(--sand-dark);
+  background: var(--warm-white);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.logo {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -.5px;
+}
+.logo span { color: var(--clay); }
+
+.topBarRight { display: flex; align-items: center; gap: 20px; }
+
+.liveBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--green-light);
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 13px;
+  border-radius: 100px;
+  border: 1px solid var(--green-border);
+}
+.liveDot {
+  width: 7px; height: 7px;
+  background: var(--green);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+.backLink {
+  font-size: 14px;
+  color: var(--ink-muted);
+  font-weight: 500;
+  transition: color .2s;
+}
+.backLink:hover { color: var(--ink); }
+
+.layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 32px;
+  max-width: 1150px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 5% 48px;
+  flex: 1;
+  align-items: start;
+}
+
+/* SIDEBAR */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 88px;
+}
+
+.agentProfile {
+  background: var(--warm-white);
+  border: 1px solid var(--sand-dark);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+.bigAvatar {
+  width: 64px; height: 64px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--clay), var(--clay-dark));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 30px;
+  margin: 0 auto 14px;
+}
+.agentProfile h2 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+}
+.role { font-size: 13px; color: var(--ink-muted); margin: 2px 0 12px; }
+.statusPill {
+  display: inline-block;
+  font-size: 12px;
+  color: var(--green);
+  font-weight: 500;
+  background: var(--green-light);
+  padding: 4px 12px;
+  border-radius: 100px;
+  border: 1px solid var(--green-border);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.statCard {
+  background: var(--warm-white);
+  border: 1px solid var(--sand-dark);
+  border-radius: 12px;
+  padding: 14px;
+  transition: all .3s;
+}
+.statVal {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.1;
+}
+.statLabel { font-size: 11px; color: var(--ink-light); margin-top: 4px; line-height: 1.35; }
+
+.capsSection {
+  background: var(--warm-white);
+  border: 1px solid var(--sand-dark);
+  border-radius: 16px;
+  padding: 20px;
+}
+.capsTitle {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--ink-light);
+  margin-bottom: 14px;
+}
+.capRow {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 8px 0;
+}
+.capRow + .capRow { border-top: 1px solid var(--sand); }
+.capIcon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+.capLabel { font-size: 13px; font-weight: 500; color: var(--ink); }
+.capDesc { font-size: 12px; color: var(--ink-light); line-height: 1.4; }
+
+.ctaBox {
+  background: var(--ink);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+}
+.ctaBox p { font-size: 13px; color: rgba(255,255,255,.75); margin-bottom: 14px; line-height: 1.5; }
+.ctaBtn {
+  display: inline-block;
+  background: var(--clay);
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all .2s;
+}
+.ctaBtn:hover { background: var(--clay-dark); transform: translateY(-1px); }
+
+/* CHAT AREA */
+.chatArea { display: flex; flex-direction: column; gap: 20px; }
+.chatIntro h1 {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -.5px;
+  margin-bottom: 6px;
+}
+.chatIntro p { font-size: 15px; color: var(--ink-muted); font-weight: 300; }
+
+@media(max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+  .sidebar { position: static; order: 2; }
+  .chatArea { order: 1; }
+  .chatIntro h1 { font-size: 24px; }
+}
